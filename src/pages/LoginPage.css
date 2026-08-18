@@ -1,0 +1,149 @@
+.login-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.login-left {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background-color: var(--bg-white);
+}
+
+.login-form-wrapper {
+  width: 100%;
+  max-width: 410px;
+}
+
+.login-title {
+  color: #2b3674;
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  letter-spacing: -0.5px;
+}
+
+.login-subtitle {
+  color: #a3aed0;
+  font-size: 16px;
+  margin-bottom: 24px;
+  font-weight: 400;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form .form-item-email {
+  margin-bottom: 24px;
+}
+
+.login-form .form-item-password {
+  margin-bottom: 16px;
+}
+
+.login-form .form-item-actions {
+  margin-bottom: 20px;
+}
+
+.login-form .form-item-button {
+  margin-bottom: 0;
+}
+
+.login-form .ant-form-item-label {
+  padding-bottom: 2px !important;
+}
+
+.login-form .ant-form-item-label>label {
+  color: #2b3674;
+  font-size: 14px;
+  font-weight: 500;
+  height: auto !important;
+}
+
+.login-form .ant-form-item-label > label.ant-form-item-required::before {
+  display: none !important;
+}
+
+.login-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.checkbox-label {
+  color: #2b3674;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.forgot-password {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--primary);
+}
+
+.login-form-button {
+  font-weight: 600;
+  box-shadow: none;
+}
+
+.signup-prompt {
+  margin-top: 32px;
+  text-align: center;
+  color: #2b3674;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.signup-prompt a {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.login-right {
+  flex: 1;
+  background: url('/bg.png') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom-left-radius: 200px;
+  padding: 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.branding {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  z-index: 1;
+}
+
+.logo {
+  width: 140px;
+  height: auto;
+  margin-bottom: 24px;
+}
+
+.brand-name {
+  color: white;
+  font-size: 44px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 900px) {
+  .login-container {
+    flex-direction: column;
+  }
+
+  .login-right {
+    display: none;
+  }
+}
