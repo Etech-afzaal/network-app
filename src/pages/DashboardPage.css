@@ -154,40 +154,6 @@
   gap: 24px;
 }
 
-/* Common Section Container */
-.section-container {
-  background-color: transparent;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.section-container.white-bg {
-  background-color: var(--color-white);
-  border-radius: var(--radius-lg);
-  padding: 24px 12px;
-  box-shadow: var(--shadow-sm);
-}
-
-.section-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.section-title {
-  font-size: 20px;
-  font-weight: 600;
-  margin: 0;
-}
-
-.see-all {
-  color: var(--color-primary);
-  font-size: 14px;
-  font-weight: 600;
-  cursor: pointer;
-  text-decoration: none;
-}
 
 /* Ride Offers */
 .ride-offers-scroll {
@@ -357,48 +323,6 @@
   border: none;
 }
 
-/* Ride Responses Table */
-.table-container {
-  overflow-x: auto;
-  border-radius: 12px;
-  background-color: var(--color-white);
-  border: 1px solid var(--color-default-200);
-}
-
-.table {
-  width: 100%;
-  border-collapse: collapse;
-}
-
-.table th {
-  text-align: left;
-  padding: 12px 12px;
-  color: white;
-  font-weight: 600;
-  font-size: 14px;
-  background-color: #0A5B52;
-}
-
-.table th:first-child {
-  border-top-left-radius: 12px;
-}
-
-.table th:last-child {
-  border-top-right-radius: 12px;
-}
-
-.table td {
-  padding: 16px 12px;
-  background-color: var(--color-white);
-  font-size: 14px;
-  color: #11181c;
-  border-bottom: 1px solid var(--color-default-200);
-  vertical-align: top;
-}
-
-.table tr:last-child td {
-  border-bottom: none;
-}
 
 .table-row {
   transition: background-color 0.2s ease;

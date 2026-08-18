@@ -1,9 +1,9 @@
 # Network App Progress Tracker
 
 ## 1. Design System & Global Styling
-**Status:** 🟡 Pending / In Progress
+**Status:** 🟢 Completed
 
-*First, we need to finalize the global design system (if not fully completed). The colors, typography, and component styles that have been established in the Login and Dashboard pages will be used across all other pages to ensure complete consistency.*
+*The global design system has been finalized. The colors, typography, and core layout component styles (such as white containers, section headers, and data tables) have been extracted to `index.css` to be globally accessible across all pages.*
 
 ---
 
